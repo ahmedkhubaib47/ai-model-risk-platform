@@ -1,0 +1,626 @@
+{
+  "seed": 20261227,
+  "threshold": 0.3,
+  "n_train": 12000,
+  "n_test": 6000,
+  "n_drift": 6000,
+  "train_base_rate": 0.16216666666666665,
+  "test_base_rate": 0.1535,
+  "drift_base_rate": 0.32233333333333336,
+  "diagnostics": {
+    "performance": {
+      "champion (logistic regression)": 0.7747581694567848,
+      "challenger (gradient boosting)": 0.7655350564233856
+    },
+    "drift": [
+      {
+        "variable": "champion_score",
+        "psi": 0.7479647503631636,
+        "psi_band": "large shift",
+        "ks_statistic": 0.35774999999999996,
+        "ks_p_value": 0.0,
+        "js_divergence": 0.08753514951544426,
+        "js_normalized": 0.12628652610940538,
+        "reference_mean": 0.16223384799713833,
+        "current_mean": 0.31686171478248676
+      },
+      {
+        "variable": "utilization",
+        "psi": 0.4199834239579999,
+        "psi_band": "large shift",
+        "ks_statistic": 0.26200000000000007,
+        "ks_p_value": 9.239196258216278e-243,
+        "js_divergence": 0.050514931747558875,
+        "js_normalized": 0.07287764152304765,
+        "reference_mean": 0.4335778035067325,
+        "current_mean": 0.5639887261950635
+      },
+      {
+        "variable": "debt_to_income",
+        "psi": 0.3002128509763768,
+        "psi_band": "large shift",
+        "ks_statistic": 0.22233333333333333,
+        "ks_p_value": 3.6525651234434954e-174,
+        "js_divergence": 0.036397391540044725,
+        "js_normalized": 0.05251033627611644,
+        "reference_mean": 0.32749334804018276,
+        "current_mean": 0.389222334235068
+      },
+      {
+        "variable": "inquiries_6m",
+        "psi": 0.15829609915815046,
+        "psi_band": "moderate shift",
+        "ks_statistic": 0.17583333333333329,
+        "ks_p_value": 1.2227251717399271e-108,
+        "js_divergence": 0.019592262129323045,
+        "js_normalized": 0.028265659413771,
+        "reference_mean": 1.09625,
+        "current_mean": 1.5971666666666666
+      },
+      {
+        "variable": "delinquencies_2y",
+        "psi": 0.09700606192830909,
+        "psi_band": "stable",
+        "ks_statistic": 0.13591666666666663,
+        "ks_p_value": 6.54608342510636e-65,
+        "js_divergence": 0.012008430351178798,
+        "js_normalized": 0.017324502916506165,
+        "reference_mean": 0.5414166666666667,
+        "current_mean": 0.8041666666666667
+      },
+      {
+        "variable": "log_income",
+        "psi": 0.038812831527630494,
+        "psi_band": "stable",
+        "ks_statistic": 0.08066666666666666,
+        "ks_p_value": 4.3457235726429345e-23,
+        "js_divergence": 0.004831991605484448,
+        "js_normalized": 0.006971090326849514,
+        "reference_mean": 10.848251133600764,
+        "current_mean": 10.738739520436818
+      },
+      {
+        "variable": "age",
+        "psi": 0.0018899764633111562,
+        "psi_band": "stable",
+        "ks_statistic": 0.013333333333333336,
+        "ks_p_value": 0.47157506892391476,
+        "js_divergence": 0.00023621479731981716,
+        "js_normalized": 0.0003407859166778918,
+        "reference_mean": 44.136551342269165,
+        "current_mean": 44.29208155831287
+      },
+      {
+        "variable": "log_loan_amount",
+        "psi": 0.001834036400163088,
+        "psi_band": "stable",
+        "ks_statistic": 0.009333333333333305,
+        "ks_p_value": 0.8735416028414421,
+        "js_divergence": 0.0002292153161564447,
+        "js_normalized": 0.0003306877999146987,
+        "reference_mean": 9.597746607636601,
+        "current_mean": 9.606787956683752
+      },
+      {
+        "variable": "credit_history_years",
+        "psi": 0.001303804661017049,
+        "psi_band": "stable",
+        "ks_statistic": 0.0086666666666666,
+        "ks_p_value": 0.9220777531482733,
+        "js_divergence": 0.0001629518494477961,
+        "js_normalized": 0.00023508982510202044,
+        "reference_mean": 11.05717521603988,
+        "current_mean": 11.013503245499548
+      }
+    ],
+    "calibration": {
+      "ece": 0.011937720694740939,
+      "mce": 0.0271591014277468,
+      "brier_score": 0.10807327000121757,
+      "brier_binned": 0.11008292252594477,
+      "reliability": 0.0002076447481669849,
+      "resolution": 0.020062472222222225,
+      "uncertainty": 0.12993775,
+      "base_rate": 0.1535,
+      "n_bins": 10,
+      "calibration_intercept": -0.036653407243116345,
+      "calibration_slope": 1.015117632467147,
+      "calibration_intercept_se": 0.06613612220834728,
+      "calibration_slope_se": 0.03940020938281206,
+      "reliability_table": [
+        {
+          "bin": 0,
+          "count": 600,
+          "mean_forecast": 0.02104191009755317,
+          "observed_frequency": 0.021666666666666667,
+          "gap": 0.0006247565691134965
+        },
+        {
+          "bin": 1,
+          "count": 600,
+          "mean_forecast": 0.03958738151160844,
+          "observed_frequency": 0.04666666666666667,
+          "gap": 0.007079285155058228
+        },
+        {
+          "bin": 2,
+          "count": 600,
+          "mean_forecast": 0.05646046046150708,
+          "observed_frequency": 0.065,
+          "gap": 0.008539539538492923
+        },
+        {
+          "bin": 3,
+          "count": 600,
+          "mean_forecast": 0.07506962578332278,
+          "observed_frequency": 0.07333333333333333,
+          "gap": 0.0017362924499894489
+        },
+        {
+          "bin": 4,
+          "count": 600,
+          "mean_forecast": 0.09882608535971854,
+          "observed_frequency": 0.08333333333333333,
+          "gap": 0.015492752026385212
+        },
+        {
+          "bin": 5,
+          "count": 600,
+          "mean_forecast": 0.1271591014277468,
+          "observed_frequency": 0.1,
+          "gap": 0.0271591014277468
+        },
+        {
+          "bin": 6,
+          "count": 600,
+          "mean_forecast": 0.16308710187467634,
+          "observed_frequency": 0.15166666666666667,
+          "gap": 0.011420435208009672
+        },
+        {
+          "bin": 7,
+          "count": 600,
+          "mean_forecast": 0.21352763112305978,
+          "observed_frequency": 0.20166666666666666,
+          "gap": 0.01186096445639312
+        },
+        {
+          "bin": 8,
+          "count": 600,
+          "mean_forecast": 0.29708205738083815,
+          "observed_frequency": 0.2733333333333333,
+          "gap": 0.023748724047504832
+        },
+        {
+          "bin": 9,
+          "count": 600,
+          "mean_forecast": 0.5066179772646177,
+          "observed_frequency": 0.5183333333333333,
+          "gap": 0.011715356068715654
+        }
+      ]
+    },
+    "fairness": {
+      "groups": {
+        "segment_A": {
+          "n": 3342,
+          "base_rate": 0.13674446439257928,
+          "selection_rate": 0.12627169359664872,
+          "true_positive_rate": 0.40700218818380746,
+          "false_positive_rate": 0.08180242634315425,
+          "positive_predictive_value": 0.44075829383886256,
+          "accuracy": 0.848294434470377,
+          "tp": 186,
+          "fp": 236,
+          "tn": 2649,
+          "fn": 271
+        },
+        "segment_B": {
+          "n": 2658,
+          "base_rate": 0.1745673438675696,
+          "selection_rate": 0.1651617757712566,
+          "true_positive_rate": 0.44396551724137934,
+          "false_positive_rate": 0.10619872379216044,
+          "positive_predictive_value": 0.46924829157175396,
+          "accuracy": 0.8152746425884123,
+          "tp": 206,
+          "fp": 233,
+          "tn": 1961,
+          "fn": 258
+        }
+      },
+      "disparities": {
+        "demographic_parity_difference": {
+          "estimate": 0.038890082174607876,
+          "ci_lower": 0.020813617664891867,
+          "ci_upper": 0.057399045836130196,
+          "n_bootstrap_used": 500
+        },
+        "demographic_parity_ratio": {
+          "estimate": 0.7645333976762922,
+          "ci_lower": 0.6743626250054585,
+          "ci_upper": 0.8638031654082465,
+          "n_bootstrap_used": 500
+        },
+        "equal_opportunity_difference": {
+          "estimate": 0.03696332905757188,
+          "ci_lower": 0.0019488488039402514,
+          "ci_upper": 0.10599887964542791,
+          "n_bootstrap_used": 500
+        },
+        "equalized_odds_difference": {
+          "estimate": 0.03696332905757188,
+          "ci_lower": 0.014891198728605252,
+          "ci_upper": 0.10599887964542791,
+          "n_bootstrap_used": 500
+        },
+        "predictive_parity_difference": {
+          "estimate": 0.028489997732891403,
+          "ci_lower": 0.0020286928345214957,
+          "ci_upper": 0.093257738985471,
+          "n_bootstrap_used": 500
+        }
+      },
+      "confidence_level": 0.95
+    },
+    "stability": {
+      "perturbation": {
+        "noise_fraction": 0.05,
+        "n_repeats": 20,
+        "threshold": 0.3,
+        "mean_flip_rate": 0.009016666666666668,
+        "max_flip_rate": 0.010666666666666666,
+        "mean_abs_probability_change": 0.005041605708042046,
+        "mean_rank_correlation": 0.998587453855207
+      },
+      "monotonicity": [
+        {
+          "feature_index": 2,
+          "direction": "increasing",
+          "grid": [
+            0.0,
+            0.1,
+            0.2,
+            0.30000000000000004,
+            0.4,
+            0.5,
+            0.6000000000000001,
+            0.7000000000000001,
+            0.8,
+            0.9,
+            1.0
+          ],
+          "partial_dependence": [
+            0.04967790521432734,
+            0.06514724137056739,
+            0.08471158851600691,
+            0.10908874446000418,
+            0.1389543815782335,
+            0.17485951650956083,
+            0.21713164836048426,
+            0.26577116000156625,
+            0.3203613606916422,
+            0.38001513151925564,
+            0.44338052887210444
+          ],
+          "consistent_fraction": 1.0,
+          "n_violations": 0,
+          "is_monotonic": true,
+          "feature": "utilization"
+        },
+        {
+          "feature_index": 1,
+          "direction": "increasing",
+          "grid": [
+            0.05,
+            0.12,
+            0.19,
+            0.25999999999999995,
+            0.32999999999999996,
+            0.39999999999999997,
+            0.4699999999999999,
+            0.5399999999999999,
+            0.61,
+            0.6799999999999999,
+            0.75
+          ],
+          "partial_dependence": [
+            0.07639725979572941,
+            0.09229810055181743,
+            0.11087276654159327,
+            0.1323657514811406,
+            0.15698236738899773,
+            0.18486889099607182,
+            0.2160920390965236,
+            0.25061976466363595,
+            0.28830571551322376,
+            0.32887971146331246,
+            0.3719462219322917
+          ],
+          "consistent_fraction": 1.0,
+          "n_violations": 0,
+          "is_monotonic": true,
+          "feature": "debt_to_income"
+        },
+        {
+          "feature_index": 0,
+          "direction": "decreasing",
+          "grid": [
+            9.8,
+            10.020000000000001,
+            10.24,
+            10.46,
+            10.68,
+            10.9,
+            11.120000000000001,
+            11.34,
+            11.56,
+            11.78,
+            12.0
+          ],
+          "partial_dependence": [
+            0.255800347185126,
+            0.23158280452934188,
+            0.20888071468664035,
+            0.18772642367780853,
+            0.16812806371019143,
+            0.1500719040352581,
+            0.13352508157588364,
+            0.1184385541891339,
+            0.10475013177526007,
+            0.0923874593708133,
+            0.08127084925064662
+          ],
+          "consistent_fraction": 1.0,
+          "n_violations": 0,
+          "is_monotonic": true,
+          "feature": "log_income"
+        }
+      ],
+      "sensitivity": [
+        {
+          "feature": "utilization",
+          "pd_range": 0.23118026178117265,
+          "pd_at_low": 0.06444605426302077,
+          "pd_at_high": 0.2956263160441934,
+          "direction": "increasing"
+        },
+        {
+          "feature": "delinquencies_2y",
+          "pd_range": 0.21275967321456318,
+          "pd_at_low": 0.10710381161334603,
+          "pd_at_high": 0.3198634848279092,
+          "direction": "increasing"
+        },
+        {
+          "feature": "log_income",
+          "pd_range": 0.14921874494034512,
+          "pd_at_low": 0.2435445982029418,
+          "pd_at_high": 0.09432585326259668,
+          "direction": "decreasing"
+        },
+        {
+          "feature": "debt_to_income",
+          "pd_range": 0.1363722701480769,
+          "pd_at_low": 0.09908422052298753,
+          "pd_at_high": 0.23545649067106442,
+          "direction": "increasing"
+        },
+        {
+          "feature": "credit_history_years",
+          "pd_range": 0.1143416275605153,
+          "pd_at_low": 0.22226560995414343,
+          "pd_at_high": 0.10792398239362813,
+          "direction": "decreasing"
+        },
+        {
+          "feature": "inquiries_6m",
+          "pd_range": 0.10491039940871358,
+          "pd_at_low": 0.12441366851378541,
+          "pd_at_high": 0.229324067922499,
+          "direction": "increasing"
+        },
+        {
+          "feature": "log_loan_amount",
+          "pd_range": 0.09605630275023404,
+          "pd_at_low": 0.1148856469258455,
+          "pd_at_high": 0.21094194967607954,
+          "direction": "increasing"
+        },
+        {
+          "feature": "age",
+          "pd_range": 0.028001004871749613,
+          "pd_at_low": 0.17409151835010103,
+          "pd_at_high": 0.14609051347835142,
+          "direction": "decreasing"
+        }
+      ],
+      "shift_scenarios": [
+        {
+          "scenario": "mild_adverse_shift",
+          "score_psi": 0.08294811046310982,
+          "score_psi_band": "stable",
+          "ks_statistic": 0.1195,
+          "ks_p_value": 1.00943164183984e-37,
+          "baseline_mean_score": 0.15984593322846488,
+          "scenario_mean_score": 0.19842476303288625,
+          "mean_score_change": 0.03857882980442137
+        },
+        {
+          "scenario": "severe_adverse_shift",
+          "score_psi": 0.9847583586620539,
+          "score_psi_band": "large shift",
+          "ks_statistic": 0.3888333333333333,
+          "ks_p_value": 0.0,
+          "baseline_mean_score": 0.15984593322846488,
+          "scenario_mean_score": 0.32336164989660005,
+          "mean_score_change": 0.16351571666813516
+        }
+      ]
+    },
+    "challenger": {
+      "delong": {
+        "auc_a": 0.7747581694567848,
+        "auc_b": 0.7655350564233856,
+        "difference": 0.009223113033399177,
+        "std_error": 0.002519385698078151,
+        "z_statistic": 3.660857898984976,
+        "p_value": 0.00025137215245552014,
+        "ci_lower": 0.004285207802000699,
+        "ci_upper": 0.014161018264797657,
+        "n_positive": 921,
+        "n_negative": 5079
+      },
+      "bootstrap": {
+        "difference": 0.009223113033399177,
+        "ci_lower": 0.004223023781259369,
+        "ci_upper": 0.014818775935228819,
+        "bootstrap_std_error": 0.002629424849082068,
+        "p_value": 0.0,
+        "n_bootstrap": 500
+      },
+      "mcnemar": {
+        "b_a_right_b_wrong": 125,
+        "c_a_wrong_b_right": 143,
+        "chi_square_cc": 1.078358208955224,
+        "p_value_chi_square": 0.29906512635659954,
+        "p_value_exact": 0.29905406077947067
+      }
+    }
+  },
+  "findings": [
+    {
+      "metric": "PSI: champion_score",
+      "value": 0.7479647503631636,
+      "status": "fail",
+      "severity": "high",
+      "detail": "band: large shift; KS statistic 0.3577"
+    },
+    {
+      "metric": "PSI: utilization",
+      "value": 0.4199834239579999,
+      "status": "fail",
+      "severity": "high",
+      "detail": "band: large shift; KS statistic 0.2620"
+    },
+    {
+      "metric": "PSI: debt_to_income",
+      "value": 0.3002128509763768,
+      "status": "fail",
+      "severity": "high",
+      "detail": "band: large shift; KS statistic 0.2223"
+    },
+    {
+      "metric": "PSI: inquiries_6m",
+      "value": 0.15829609915815046,
+      "status": "warn",
+      "severity": "moderate",
+      "detail": "band: moderate shift; KS statistic 0.1758"
+    },
+    {
+      "metric": "PSI: delinquencies_2y",
+      "value": 0.09700606192830909,
+      "status": "pass",
+      "severity": "none",
+      "detail": "band: stable; KS statistic 0.1359"
+    },
+    {
+      "metric": "PSI: log_income",
+      "value": 0.038812831527630494,
+      "status": "pass",
+      "severity": "none",
+      "detail": "band: stable; KS statistic 0.0807"
+    },
+    {
+      "metric": "PSI: age",
+      "value": 0.0018899764633111562,
+      "status": "pass",
+      "severity": "none",
+      "detail": "band: stable; KS statistic 0.0133"
+    },
+    {
+      "metric": "PSI: log_loan_amount",
+      "value": 0.001834036400163088,
+      "status": "pass",
+      "severity": "none",
+      "detail": "band: stable; KS statistic 0.0093"
+    },
+    {
+      "metric": "PSI: credit_history_years",
+      "value": 0.001303804661017049,
+      "status": "pass",
+      "severity": "none",
+      "detail": "band: stable; KS statistic 0.0087"
+    },
+    {
+      "metric": "Expected calibration error",
+      "value": 0.011937720694740939,
+      "status": "pass",
+      "severity": "none",
+      "detail": "count-weighted mean calibration gap"
+    },
+    {
+      "metric": "Maximum calibration error",
+      "value": 0.0271591014277468,
+      "status": "pass",
+      "severity": "none",
+      "detail": "largest per-bin calibration gap"
+    },
+    {
+      "metric": "Calibration slope deviation from 1",
+      "value": 0.015117632467146924,
+      "status": "pass",
+      "severity": "none",
+      "detail": "slope 1.015, intercept -0.037"
+    },
+    {
+      "metric": "Demographic parity difference",
+      "value": 0.038890082174607876,
+      "status": "pass",
+      "severity": "none",
+      "detail": "95% CI [0.0208, 0.0574] (bootstrap)"
+    },
+    {
+      "metric": "Equal opportunity difference",
+      "value": 0.03696332905757188,
+      "status": "pass",
+      "severity": "none",
+      "detail": "95% CI [0.0019, 0.1060] (bootstrap)"
+    },
+    {
+      "metric": "Equalized odds difference",
+      "value": 0.03696332905757188,
+      "status": "pass",
+      "severity": "none",
+      "detail": "95% CI [0.0149, 0.1060] (bootstrap)"
+    },
+    {
+      "metric": "Predictive parity difference",
+      "value": 0.028489997732891403,
+      "status": "pass",
+      "severity": "none",
+      "detail": "95% CI [0.0020, 0.0933] (bootstrap)"
+    },
+    {
+      "metric": "Demographic parity ratio",
+      "value": 0.7645333976762922,
+      "status": "fail",
+      "severity": "high",
+      "detail": "min/max selection-rate ratio; 0.80 is the four-fifths reference for favorable selections, so interpretation depends on outcome coding"
+    },
+    {
+      "metric": "Perturbation decision flip rate",
+      "value": 0.009016666666666668,
+      "status": "pass",
+      "severity": "none",
+      "detail": "feature noise at 5% of feature standard deviation"
+    },
+    {
+      "metric": "Challenger benchmarking (AUC difference, champion - challenger)",
+      "value": 0.009223113033399177,
+      "status": "pass",
+      "severity": "none",
+      "detail": "champion AUC at least challenger AUC (DeLong); p = 0.0003"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "AI Model Risk Platform: Drift, Calibration, Fairness, Stability, and Champion-Challenger Validation"
+version: 0.1.0
+date-released: 2026-12-27
+authors:
+  - family-names: Khubaib
+    given-names: Ahmed
+    affiliation: "Georgia State University"
+abstract: >-
+  A model risk validation toolkit implementing population drift
+  diagnostics (PSI, KS, Jensen-Shannon), calibration analysis (ECE,
+  Brier score with Murphy decomposition, recalibration slope),
+  group fairness metrics with bootstrap intervals, stability and
+  sensitivity checks, DeLong champion-challenger benchmarking, and
+  SR 11-7-style validation report generation, demonstrated on
+  synthetic data.
+keywords:
+  - model risk management
+  - model validation
+  - SR 11-7
+  - drift detection
+  - calibration
+  - fairness
+  - DeLong test
