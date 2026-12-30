@@ -311,3 +311,7 @@ well under a minute.
 ```
 
 See `CITATION.cff` for machine-readable citation metadata.
+
+## License
+
+Code: MIT — see `LICENSE`.
